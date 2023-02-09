@@ -44,3 +44,37 @@
 
 ### Blockquotes
 
+#### 1.
+<img width="726" alt="image" src="https://user-images.githubusercontent.com/108267077/217779241-9a04a492-790a-4858-9f2b-ef9e0483eee8.png">
+
+#### 2.
+<img width="711" alt="image" src="https://user-images.githubusercontent.com/108267077/217779577-ed5fa8bd-7074-4205-84e4-10f81b72ff1e.png">
+
+#### 3.
+<img width="696" alt="image" src="https://user-images.githubusercontent.com/108267077/217780071-367c04cd-f8af-44e3-8131-430add7cff5b.png">
+
+### Lists
+
+#### 1.
+<img width="756" alt="image" src="https://user-images.githubusercontent.com/108267077/217780437-36f96dc8-13a6-4dee-bbb2-21738f618a98.png">
+
+#### 2.
+<img width="704" alt="image" src="https://user-images.githubusercontent.com/108267077/217780670-3c2d241d-0ad8-4c11-9bda-1027f31da9db.png">
+
+#### 3.
+<img width="751" alt="image" src="https://user-images.githubusercontent.com/108267077/217780995-8a69487e-36bc-41ac-856e-1bc6c5321d05.png">
+
+#### 4.
+<img width="752" alt="image" src="https://user-images.githubusercontent.com/108267077/217781779-da5abb7e-75fb-47b7-a39e-98015735f36c.png">
+
+#### 5.
+<img width="815" alt="image" src="https://user-images.githubusercontent.com/108267077/217782956-a70e8999-3a61-44c4-963d-be94743bad2a.png">
+
+### Paragraphs
+
+#### 1.
+<img width="732" alt="image" src="https://user-images.githubusercontent.com/108267077/217787921-ccc9afe0-8824-4ece-a301-6cb316565f17.png">
+
+#### 2.
+
+
