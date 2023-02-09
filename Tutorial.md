@@ -76,5 +76,9 @@
 <img width="732" alt="image" src="https://user-images.githubusercontent.com/108267077/217787921-ccc9afe0-8824-4ece-a301-6cb316565f17.png">
 
 #### 2.
+![image](https://user-images.githubusercontent.com/108267077/217809847-592ddfbe-ed33-4686-a694-e4351be310e9.png)
+
+### Done
+![image](https://user-images.githubusercontent.com/108267077/217809965-aaf4a255-559f-40aa-9f7b-d67b6cd02e0a.png)
 
 
