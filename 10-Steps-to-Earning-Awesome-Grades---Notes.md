@@ -92,6 +92,7 @@ Jeg har lært at jeg skal organiserer mine filer bedre, samt at være bedre til 
 #### Hvad handler Kapitlet om?
 1. Overkom "Jeg orker det ikke" - _"Jeg orker det ikke, men jeg gør det alligevel"_
 2. Forståelse af udskydelses regnestykket
+
 ![image](https://user-images.githubusercontent.com/108267077/217845755-d3e62057-4a04-4485-a8b4-e7cf22594029.png)
 
 3. Opbyg stærke vaner - Viljestyrke er en ressource
