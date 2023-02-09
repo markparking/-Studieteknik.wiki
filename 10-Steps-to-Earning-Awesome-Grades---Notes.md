@@ -102,4 +102,39 @@ Jeg har lært at jeg skal organiserer mine filer bedre, samt at være bedre til 
 #### Hvad har jeg fået ud af det?
 Udskydelse er nok min største udfordring, så jeg fik rigtig meget ud af "Jeg orker ikke, men jeg gør det alligevel".
 
-###
+### Step 8.
+
+#### Hvad handler kapitlet om?
+1. Replikker prøve kriterierne
+2. Læg vægt på aktiv læring
+3. Benyt repetition med mellemrum
+4. Sådan studerer du matematik (eller lignende fag) - DO. THE. MATH.
+
+#### Hvad fik jeg ud af det?
+Jeg har lært at jeg skal teste mig selv løbende så jeg er sikker på at jeg ikke har misset en vigtig bid information.
+Jeg har faktisk installeret Anki Appen som bliver anbefalet, og testet mig selv på kode spørgsmål.
+
+### Step 9
+
+#### Hvad handler kapitlet om?
+1. Lav et Brain-Dump - Skriv alt ned du kan tænke på om et emne, også eventuelle spørgsmål
+2. Skab fokus og nøgle spørgsmål
+3. Lav bedre research
+4. Skriv et dårligt første udkast - og ret det bagefter
+5. Rediger uden nåde - lad være med at gemme på stykker fordi du kan lide dem når de ikke er relevante
+
+#### Hvad fik jeg ud af det?
+Jeg fik ikke det store ud af dette kapitel, da det er metoder jeg lærte både på min professionsbachelor, og universitetet.
+
+### Step 10
+
+#### Hvad handler kapitlet om?
+1. Få gruppeprojekter til at stinke mindre
+2. Gør god brug af det første "møde" - Alle til stede, snak om hele processen, planlæg, og læg aftaler
+3. Undgå bystander effekten
+4. Løsninger og miksturer
+5. Brug bedre værktøjer til at blive mere effektiv - _Google Docs_ , _Trello_ , _Slack_
+
+#### Hvad fik jeg ud af det?
+Jeg tror at det bedste jeg har fået ud af dette kapitel er nok at bruge det første møde ordentligt.
+Det er tit sket at jeg har lavet dårlige opgaver i gruppe, fordi vi ikke havde planlagt og opdelt bedre.
