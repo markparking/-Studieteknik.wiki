@@ -1,4 +1,4 @@
-### Step 1.
+## Step 1.
 
 #### Hvad handler kapitlet om?
 1. Følg mere med i timen - Duh
@@ -26,7 +26,7 @@ it that I don’t understand?
 #### Hvad har jeg fået ud af det?
 Jeg er blevet ret glad for Corson Teknikken, og ser frem til at benytte mig mere af den.
 
-### Step 2.
+## Step 2.
 
 #### Hvad handler kapitlet om?
 1. De 5 notetagningsmetoder - _The Outline Method_ , _The Cornell Method_ , _The Mind Map Method_ , _The Flow Method_ , _The “Write on the Slides” Method_ 
@@ -35,7 +35,7 @@ Jeg er blevet ret glad for Corson Teknikken, og ser frem til at benytte mig mere
 #### Hvad har jeg fået ud af det?
 Jeg har lært en række forskellige notetagningsmetoder som jeg skal have afprøvet mere i dybden.
 
-### Step 3.
+## Step 3.
 
 #### Hvad handler kapitlet om?
 1. Lad være med at læse ALLE lektierne - Forskellen på Primær læsning og sekundær læsning
@@ -48,7 +48,7 @@ Jeg har lært en række forskellige notetagningsmetoder som jeg skal have afprø
 #### Hvad jeg har fået ud af det?
 Jeg har lært at læsnings teknik er en vigtig faktor når jeg læser lektier. Jeg falder dog mest til Pseudo skimming.
 
-### Step 4.
+## Step 4.
 
 #### Hvad handler kapitlet om?
 1. Planlægnings metode VS. Robot metoden
@@ -64,18 +64,18 @@ Jeg har lært at læsnings teknik er en vigtig faktor når jeg læser lektier. J
 Jeg skal blive bedre til at benytte mig af Captain America metoden, da det gør en proces mere overskuelig. 
 Jeg vil samtidig også gerne prøve Timeboxing metoden.
 
-### Step 5.
+## Step 5.
 
 #### Hvad handler kapitlet om?
 1. Lokation - Hvor studerer du henne, vigtigheden af at vælge det rigtige sted
 2. Musik og lyd - Musik kan hjælpe med at sætte gang i flow, White noise, Ambient noise
 3. Limiter distraheringer - Vi stiller efter Flow state, Andre mennesker kan distraherer (men også hjælpe) flow, Limiter teknologiske distraheringer
 
-# Hvad har jeg fået ud af det?
+#### Hvad har jeg fået ud af det?
 Jeg har allerede brugt musik som et stærkt værktøj til når jeg skal arbejde fokuseret.
 Jeg har dog lært at jeg måske skal være bedre til at begrænse distraheringer fra omverdenen.
 
-### Step 6.
+## Step 6.
 
 #### Hvad handler kapitlet om?
 1. Organiser filer bedre
@@ -87,7 +87,7 @@ Jeg har dog lært at jeg måske skal være bedre til at begrænse distraheringer
 #### Hvad har jeg fået ud af det?
 Jeg har lært at jeg skal organiserer mine filer bedre, samt at være bedre til at arkiverer mine noter bedre, så jeg aldrig kommer til at mangle dem igen.
 
-### Step 7. 
+## Step 7. 
 
 #### Hvad handler Kapitlet om?
 1. Overkom "Jeg orker det ikke" - _"Jeg orker det ikke, men jeg gør det alligevel"_
@@ -102,7 +102,7 @@ Jeg har lært at jeg skal organiserer mine filer bedre, samt at være bedre til 
 #### Hvad har jeg fået ud af det?
 Udskydelse er nok min største udfordring, så jeg fik rigtig meget ud af "Jeg orker ikke, men jeg gør det alligevel".
 
-### Step 8.
+## Step 8.
 
 #### Hvad handler kapitlet om?
 1. Replikker prøve kriterierne
@@ -114,7 +114,7 @@ Udskydelse er nok min største udfordring, så jeg fik rigtig meget ud af "Jeg o
 Jeg har lært at jeg skal teste mig selv løbende så jeg er sikker på at jeg ikke har misset en vigtig bid information.
 Jeg har faktisk installeret Anki Appen som bliver anbefalet, og testet mig selv på kode spørgsmål.
 
-### Step 9
+## Step 9
 
 #### Hvad handler kapitlet om?
 1. Lav et Brain-Dump - Skriv alt ned du kan tænke på om et emne, også eventuelle spørgsmål
@@ -126,7 +126,7 @@ Jeg har faktisk installeret Anki Appen som bliver anbefalet, og testet mig selv 
 #### Hvad fik jeg ud af det?
 Jeg fik ikke det store ud af dette kapitel, da det er metoder jeg lærte både på min professionsbachelor, og universitetet.
 
-### Step 10
+## Step 10
 
 #### Hvad handler kapitlet om?
 1. Få gruppeprojekter til at stinke mindre
